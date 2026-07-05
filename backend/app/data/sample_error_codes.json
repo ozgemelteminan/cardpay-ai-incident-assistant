@@ -1,0 +1,42 @@
+[
+  {
+    "code": "05",
+    "meaning": "Do Not Honor",
+    "category": "authorization",
+    "possibleCauses": [
+      "Issuer declined the transaction",
+      "Card limit issue",
+      "Suspicious transaction rule triggered"
+    ],
+    "relatedServices": [
+      "authorization-service",
+      "issuer-gateway"
+    ],
+    "severity": "medium",
+    "suggestedActions": [
+      "Check issuer response",
+      "Verify transaction amount",
+      "Review decline reason if available"
+    ]
+  },
+  {
+    "code": "91",
+    "meaning": "Issuer or switch inoperative",
+    "category": "authorization",
+    "possibleCauses": [
+      "Issuer unavailable",
+      "Network timeout",
+      "Switch response delay"
+    ],
+    "relatedServices": [
+      "issuer-gateway",
+      "switch-adapter"
+    ],
+    "severity": "medium-high",
+    "suggestedActions": [
+      "Check issuer-gateway logs",
+      "Review response time metrics",
+      "Check retry policy and timeout configuration"
+    ]
+  }
+]

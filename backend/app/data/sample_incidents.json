@@ -1,0 +1,13 @@
+[
+  {
+    "incidentId": "INC-1042",
+    "title": "Issuer response timeout during authorization",
+    "symptoms": "Transactions failed with payment error code 91 and AUTH_RESPONSE_TIMEOUT logs.",
+    "affectedService": "issuer-gateway",
+    "flow": "authorization",
+    "paymentErrorCode": "91",
+    "rootCause": "Gateway timeout threshold was too low for a slow issuer response.",
+    "resolution": "Retry timeout configuration was updated.",
+    "severity": "medium-high"
+  }
+]

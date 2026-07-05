@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# SQLite runtime database
+*.db
+backend/*.db
+
+# Frontend build/deps
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store

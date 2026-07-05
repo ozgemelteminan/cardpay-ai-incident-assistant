@@ -1,0 +1,1 @@
+export default function SourceList({sources=[]}){return <div className="sources"><h4>Sources</h4>{!sources.length?<p className="muted">No retrieved sources.</p>:sources.map((s,i)=><div className="source" key={i}><b>{s.title||'Untitled'}</b><span>{s.documentId} · {s.chunkId}</span></div>)}</div>}
